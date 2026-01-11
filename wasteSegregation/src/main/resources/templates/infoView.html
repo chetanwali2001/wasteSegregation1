@@ -1,0 +1,130 @@
+ <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Waste Segregation</title>
+    <style>
+        html, body {
+            background: url('/westSegrigation1.jpg') no-repeat center center fixed;
+            background-size: cover;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            min-height: 100%;
+        }
+
+        #header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 20px;
+            background-color: rgba(26, 26, 26, 0.9);
+            color: white;
+            font-size: 24px;
+        }
+
+        #header-buttons {
+            display: flex;
+            gap: 10px; /* Adds spacing between buttons */
+        }
+
+        #header button {
+            background-color: red;
+            color: white;
+            border: none;
+            padding: 5px 10px;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+
+        #header button:hover {
+            background-color: darkred;
+        }
+
+        #footer {
+            text-align: center;
+            padding: 10px;
+            background-color: rgba(26, 26, 26, 0.9);
+            color: white;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+
+        #content {
+            padding: 10px;
+            box-sizing: border-box;
+        }
+
+        .table-responsive-lg {
+            margin-top: 10px;
+        }
+
+        table {
+            width: 100%;
+            max-width: 1000px;
+            background-color: rgba(0, 0, 0, 0.7);
+            margin: 20px auto;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            text-align: center;
+            padding: 10px;
+            font-size: 20px;
+            color: red;
+            border: 1px solid white;
+        }
+
+        th {
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="header">
+        <div>Waste Segregation System</div>
+        <div id="header-buttons">
+            
+            <button id="logout-btn" onclick="window.location.href='/data/logout'">Logout</button>
+        </div>
+    </div>
+
+    <div id="content">
+        <div class="table-responsive-lg">
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Wet</th>
+                        <th>Dry</th>
+                        <th>Metal</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td th:text="${wet}"></td>
+                        <td th:text="${dry}"></td>
+                        <td th:text="${metal}"></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+  <div class="map-container" align="center">
+            <h2>Location: Impact College of Engineering and Applied Sciences</h2>
+           
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3886.708749680483!2d77.57887767507782!3d13.054201687268858!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae1821856cd1bd%3A0x38b02823deefc8ab!2sImpact%20College%20of%20Engineering%20and%20Applied%20Sciences!5e0!3m2!1sen!2sin!4v1734365365417!5m2!1sen!2sin" width="600" height="450"  style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    <div id="footer">@ 2024</div>
+</body>
+
+</html>
+
+ 
+ 
+ 
